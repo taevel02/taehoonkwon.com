@@ -13,3 +13,6 @@ peerDependencyRules:
     esbuild: "*"
     workbox-build: "*"
     workbox-window: "*"
+
+overrides:
+  katex: ^0.19.1
