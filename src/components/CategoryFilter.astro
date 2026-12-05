@@ -21,12 +21,23 @@ const { categories, listId } = Astro.props;
     if (!list) return;
     const items = [...list.querySelectorAll<HTMLElement>("[data-category-item]")];
     const buttons = [...filter.querySelectorAll<HTMLButtonElement>("button[data-category]")];
+    const updateEdges = () => {
+      const visibleItems = items.filter((item) => !item.hidden);
+      items.forEach((item) => {
+        const isFirst = item === visibleItems[0];
+        const isLast = item === visibleItems.at(-1);
+        item.classList.toggle("pt-0", isFirst);
+        item.classList.toggle("pb-0", isLast);
+        item.classList.toggle("border-b-[0.1em]", !isLast);
+      });
+    };
     buttons.forEach((button) => {
       button.addEventListener("click", () => {
         const selected = button.dataset.category;
         items.forEach((item) => {
           item.hidden = selected !== "all" && item.dataset.categoryItem !== selected;
         });
+        updateEdges();
         buttons.forEach((candidate) => {
           const active = candidate === button;
           candidate.classList.toggle("border-foreground", active);
