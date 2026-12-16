@@ -1,0 +1,21 @@
+<!doctype html>
+<html lang="ko">
+  <head>
+    <meta charset="utf-8" />
+    <title>페이지를 찾을 수 없습니다</title>
+    <!-- shortcut: GitHub Pages cannot return path redirects; use an edge redirect service if HTTP 301 responses are required. -->
+    <script>
+      const path = window.location.pathname;
+      const destination = path === "/set-language"
+        ? "/"
+        : path.replace(/^\/(?:en|ko)(?=\/|$)/, "") || "/";
+
+      if (destination !== path) {
+        window.location.replace(destination + window.location.search + window.location.hash);
+      }
+    </script>
+  </head>
+  <body>
+    <p>페이지를 찾을 수 없습니다. <a href="/">홈으로 돌아가기</a></p>
+  </body>
+</html>

@@ -1,10 +1,10 @@
 # taehoonkwon.com
 
-Personal archive and blog built with Astro 7.3.3 and Vite.
+Personal archive and blog built with Astro and Vite.
 
 ## Features
 
-- **Static delivery**: Content Collections generate pages at build time for Vercel.
+- **Static delivery**: Content Collections generate pages at build time for GitHub Pages.
 - **Performance**: Local fonts, image optimization, and minimal client JavaScript.
 - **Modern Styling**: Tailwind CSS v4 with custom theme support.
 - **Publishing**: RSS, Sitemap, metadata, and Google Analytics 4.
@@ -13,7 +13,7 @@ Personal archive and blog built with Astro 7.3.3 and Vite.
 
 ### Prerequisites
 
-- Node.js 22.x
+- Node.js 26.x
 - [pnpm](https://pnpm.io/)
 
 ### Installation
@@ -40,13 +40,10 @@ pnpm build
 pnpm preview
 ```
 
-## Vercel
+## GitHub Pages
 
-- Framework Preset: `Astro`
-- Build Command: `pnpm build`
-- Install Command: `pnpm install --frozen-lockfile`
-- Root Directory: repository root
-- Environment Variable: `PUBLIC_GA_MEASUREMENT_ID` (선택, 미설정 시 기본 측정 ID 사용)
-- 기존 `SUPABASE_URL`, `SUPABASE_PUBLISHABLE_KEY` 환경변수는 삭제
-
-배포 후 `/`, `/archives`, `/scuba`, `/products`, `/rss.xml`, `/sitemap.xml`을 확인하고, 기존 `/en/*`, `/ko/*` 주소가 루트 경로로 이동하는지 확인합니다.
+- The workflow in `.github/workflows/deploy.yml` builds and deploys `main` to GitHub Pages.
+- Set the Pages source to **GitHub Actions** in the repository settings.
+- `public/CNAME` configures `taehoonkwon.com` as the custom domain.
+- `public/404.html` redirects legacy `/en/*`, `/ko/*`, and `/set-language` URLs in the browser. GitHub Pages cannot return HTTP 301 redirects for these paths.
+- After deployment, check `/`, `/archives`, `/scuba`, `/products`, `/rss.xml`, and `/sitemap.xml`.
