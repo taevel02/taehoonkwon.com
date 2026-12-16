@@ -8,9 +8,6 @@ pnpm-debug.log*
 /.astro
 /.cache
 
-# Vercel
-.vercel
-
 # Environment variables
 .env
 .env.*
