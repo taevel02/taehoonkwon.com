@@ -44,6 +44,6 @@ pnpm preview
 
 - The workflow in `.github/workflows/deploy.yml` builds and deploys `main` to GitHub Pages.
 - Set the Pages source to **GitHub Actions** in the repository settings.
-- `public/CNAME` configures `taehoonkwon.com` as the custom domain.
+- Set `taehoonkwon.com` as the custom domain under **Settings > Pages**. GitHub Actions deployments do not use a `CNAME` file for this setting.
 - `public/404.html` redirects legacy `/en/*`, `/ko/*`, and `/set-language` URLs in the browser. GitHub Pages cannot return HTTP 301 redirects for these paths.
 - After deployment, check `/`, `/archives`, `/scuba`, `/products`, `/rss.xml`, and `/sitemap.xml`.
