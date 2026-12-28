@@ -12,30 +12,30 @@ However, increasing the proportion of oxygen in your breathing gas means accepti
 
 ### Increasing Oxygen, Reducing Nitrogen
 
-The standard air we breathe on land consists of approximately 21% oxygen, 78% nitrogen, and trace amounts of other gases. Nitrox refers to any gas mixture where the proportion of oxygen is intentionally increased above 22%. In recreational diving, mixtures with 32% or 36% oxygen are most commonly used as standard blends.
+The standard air we breathe on land consists of approximately 21% oxygen, 78% nitrogen, and trace amounts of other gases. In recreational diving, nitrox refers to a breathing gas mixture with more oxygen and less nitrogen than standard air. In recreational diving, mixtures with 32% or 36% oxygen are most commonly used as standard blends.
 
-The core principle here is the deliberate reduction of nitrogen, the main culprit behind decompression sickness. Because the partial pressure of nitrogen in the breathing gas is lower, the absolute amount of nitrogen absorbed by your body tissues underwater drops significantly. As a result, the No-Decompression Limit (NDL) calculated by your dive computer extends drastically compared to when using standard air, offering a powerful decompression advantage.
+The core principle here is the deliberate reduction of nitrogen, the main culprit behind decompression sickness. For the same depth and time, the lower partial pressure of nitrogen in the breathing gas reduces nitrogen uptake by your tissues. As a result, the no-decompression limit (NDL) calculated by your dive computer can be longer than when using standard air.
 
 ![Nitrox vs Air gas composition / © Taehoon Kwon](../images/the-double-edged-sword-of-nitrox/nitrox-vs-air-gas-composition.jpeg)
 
 ### The Hidden Trap in the Deep: Oxygen Toxicity
 
-The extended NDL gained by reducing nitrogen does not come for free. In return, divers must confront a much faster and more lethal risk: Central Nervous System (CNS) Oxygen Toxicity. Oxygen, the very source of life on land, transforms into a deadly toxin that can paralyze the central nervous system once underwater pressure rises and its partial pressure crosses a certain threshold.
+The extended NDL gained by reducing nitrogen does not come for free. Divers must also manage the risk of oxygen toxicity. As ambient pressure rises underwater, the partial pressure of oxygen increases, and the risk of central nervous system (CNS) oxygen toxicity depends on both oxygen partial pressure and exposure time.
 
-In recreational diving, the generally accepted maximum limit for the partial pressure of oxygen (PO2) is 1.4ata. With standard air (21% oxygen), you would have to descend to 56 meters to hit this threshold, so it is rarely a concern during normal profiles. However, the moment you breathe Nitrox 32%, your Maximum Operating Depth (MOD) is instantly restricted to just 33.7 meters.
+Recreational divers generally use an oxygen partial pressure of 1.4 ata as a planning upper limit. The higher the oxygen fraction, the shallower the depth at which this limit is reached. Using that limit, the maximum operating depth (MOD) for 32% nitrox is approximately 33.7 meters. This is a limit calculated from the gas's oxygen partial pressure, not a depth to aim for or a guarantee of safety.
 
-![Standard Air vs Nitrox 32% Maximum Operating Depth / © Taehoon Kwon](../images/the-double-edged-sword-of-nitrox/nitrox-maximum-operating-depth-limit.png)
+![Example maximum operating depth for 32% nitrox / © Taehoon Kwon](../images/the-double-edged-sword-of-nitrox/nitrox-maximum-operating-depth-limit.png)
 
-If a diver fails to recognize this depth limit and descends further, triggering oxygen toxicity, grand mal seizures and full-body convulsions can occur underwater without any warning signs. Seizures underwater directly lead to the regulator falling out of the mouth, resulting in rapid drowning before any rescue attempt can be made.
+Below this depth limit, oxygen partial pressure continues to increase, and oxygen toxicity can cause convulsions without warning. A seizure underwater can lead to loss of the regulator and drowning. Oxygen toxicity does not necessarily occur at a specific depth, nor is it ruled out at shallower depths. Exposure time and cumulative oxygen exposure across repetitive dives must also be considered.
 
 ### Diving 'Safer,' Not Just 'Longer'
 
-Many divers define the purpose of using Nitrox as "extending the remaining NDL to stay longer at 30 meters." However, this is like looking at only one side of a double-edged sword and holding the blade backward. Smart, safety-conscious divers view Nitrox as a protective shield for safer diving.
+Many divers define the purpose of using Nitrox as "extending the remaining NDL to stay longer at 30 meters." But extra time is not the only benefit of nitrox. Divers can also choose to reduce decompression stress by keeping their depth and time comparable to a dive on air.
 
-The most recommended way to utilize it is to keep your dive computer set to standard air (21%) while actually breathing from a Nitrox 32% cylinder. Your computer will restrict your NDL conservatively, calculating as if you are absorbing more nitrogen than you actually are. Meanwhile, your body absorbs far less nitrogen, lowering your risk of decompression sickness to nearly zero. Instead of pushing your NDL to the absolute limit, Nitrox should be viewed as a tool to reduce physical fatigue and minimize the post-dive impact of nitrogen accumulation.
+At the same depth and for the same duration, nitrox can reduce nitrogen uptake compared with air, but it does not eliminate the risk of decompression sickness. Before diving, personally analyze the cylinder's oxygen fraction and set your computer to match the actual gas. Standard-air no-decompression limits can inform conservative time planning, but an air setting alone cannot accurately calculate oxygen exposure for the actual mixture. A conservative approach is to respect oxygen exposure and maximum operating depth limits without using up the additional no-decompression time. There is not yet sufficient scientific evidence that nitrox reduces post-dive fatigue.
 
 ### Respecting the Math and Honoring the Limits
 
-Nitrox diving should never be done blindly by relying on a machine's default settings or an instructor's vague recommendation. Before entering the water, you must personally analyze the oxygen percentage of your cylinder using an oxygen analyzer, verify it down to the decimal point, calculate your Maximum Operating Depth (MOD), and clearly write it on the cylinder tank contents tag.
+Nitrox diving requires appropriate training and certification. Before entering the water, personally analyze the cylinder's oxygen fraction using an oxygen analyzer, set your computer and confirm the maximum operating depth in accordance with your training and device manual, and record the analyzed oxygen fraction and MOD on the cylinder contents tag.
 
-Technology is always a double-edged sword. Only when you mathematically recognize the threshold of oxygen toxicity hidden behind the sweet benefit of an extended NDL—and respect that boundary flawlessly—will Nitrox change from a dangerous hazard into a reliable partner that supports your underwater exploration with ultimate safety.
+Technology is always a double-edged sword. The benefit of a longer NDL comes with another constraint: oxygen exposure. By understanding and respecting both limits, nitrox can be more than a way to stay underwater longer; it can be a useful tool for reducing decompression stress.
