@@ -3,7 +3,7 @@ import BaseLayout from "../../../layouts/BaseLayout.astro";
 import { products } from "../../../data/products";
 
 export function getStaticPaths() {
-  return products.map((product) => ({ params: { type: product.type, slug: product.slug }, props: { product } }));
+  return products.filter(({ slug }) => slug !== "alpha-signals").map((product) => ({ params: { type: product.type, slug: product.slug }, props: { product } }));
 }
 
 const { product } = Astro.props;

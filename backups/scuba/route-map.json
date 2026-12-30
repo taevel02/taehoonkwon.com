@@ -1,0 +1,574 @@
+[
+  {
+    "file": "content/en/Coral Reef Ecosystems and Diver Etiquette.md",
+    "slug": "coral-reef-and-diver-etiquette",
+    "url": null,
+    "images": [
+      "../images/coral-reef-and-diver-etiquette/coral-growth-rate-timeline.jpeg",
+      "../images/coral-reef-and-diver-etiquette/diver-buoyancy-coral-protection-comparison.png"
+    ],
+    "internalLinks": []
+  },
+  {
+    "file": "content/en/How SAC and RMV Create Your Safety Margin.md",
+    "slug": "how-sac-and-rmv-create-your-safety-margin",
+    "url": null,
+    "images": [
+      "../images/how-sac-and-rmv-create-your-safety-margin/sac-vs-rmv-tank-dependency-concept.png",
+      "../images/how-sac-and-rmv-create-your-safety-margin/scuba-rmv-calculation-formula-workflow.png"
+    ],
+    "internalLinks": []
+  },
+  {
+    "file": "content/en/How is the Visibility Today.md",
+    "slug": "how-is-the-visibility-today",
+    "url": null,
+    "images": [
+      "../images/how-is-the-visibility-today/halocline-and-visibility.png",
+      "../images/how-is-the-visibility-today/bottom-topography-resuspension.png"
+    ],
+    "internalLinks": []
+  },
+  {
+    "file": "content/en/How to Choose a Diving Mask.md",
+    "slug": "diving-mask-selection-tips",
+    "url": null,
+    "images": [
+      "../images/diving-mask-selection-tips/diving-mask-strapless-suction-test.png"
+    ],
+    "internalLinks": []
+  },
+  {
+    "file": "content/en/Hydrodynamics in Currents.md",
+    "slug": "hydrodynamics-in-currents",
+    "url": null,
+    "images": [
+      "../images/hydrodynamics-in-currents/diver-hydrodynamics-body-angle-drag.png",
+      "../images/hydrodynamics-in-currents/ocean-floor-boundary-layer-current-mechanics.png"
+    ],
+    "internalLinks": []
+  },
+  {
+    "file": "content/en/Maintaining Stability in Surge and Swell.md",
+    "slug": "stability-in-surge-and-swell",
+    "url": null,
+    "images": [
+      "../images/stability-in-surge-and-swell/swell-to-horizontal-surge-mechanics.jpeg",
+      "../images/stability-in-surge-and-swell/diving-surge-timing-efficiency.png"
+    ],
+    "internalLinks": []
+  },
+  {
+    "file": "content/en/Mastering Drift & Current.md",
+    "slug": "mastering-drift-and-current",
+    "url": null,
+    "images": [
+      "../images/mastering-drift-and-current/benthic_boundary_layer_velocity_profile.png"
+    ],
+    "internalLinks": []
+  },
+  {
+    "file": "content/en/Nitrogen Narcosis and Oxygen Toxicity.md",
+    "slug": "nitrogen-narcosis-and-oxygen-toxicity",
+    "url": null,
+    "images": [
+      "../images/nitrogen-narcosis-and-oxygen-toxicity/inert-gas-narcosis-neuron-membrane-mechanics.png",
+      "../images/nitrogen-narcosis-and-oxygen-toxicity/cns-vs-pulmonary-oxygen-toxicity-comparison.png"
+    ],
+    "internalLinks": []
+  },
+  {
+    "file": "content/en/Preparing for Mexico Diving, The Hidden Truth of Freshwater Physics.md",
+    "slug": "preparing-for-mexico-diving",
+    "url": null,
+    "images": [
+      "../images/preparing-for-mexico-diving/freshwater_vs_saltwater_buoyancy_and_density_comparison.png"
+    ],
+    "internalLinks": []
+  },
+  {
+    "file": "content/en/Silent Bubbles and Surface Intervals.md",
+    "slug": "silent-bubbles-and-surface-intervals",
+    "url": null,
+    "images": [
+      "../images/silent-bubbles-and-surface-intervals/silent-bubbles-formation-blood-vessel.jpeg",
+      "../images/silent-bubbles-and-surface-intervals/lung-filtration-mechanism-surface-interval.png"
+    ],
+    "internalLinks": []
+  },
+  {
+    "file": "content/en/The Double Edged Sword of Nitrox.md",
+    "slug": "the-double-edged-sword-of-nitrox",
+    "url": null,
+    "images": [
+      "../images/the-double-edged-sword-of-nitrox/nitrox-vs-air-gas-composition.jpeg",
+      "../images/the-double-edged-sword-of-nitrox/nitrox-maximum-operating-depth-limit.png"
+    ],
+    "internalLinks": []
+  },
+  {
+    "file": "content/en/The Hidden Math Behind Your Dive Computer.md",
+    "slug": "the-hidden-math-behind-your-dive-computer",
+    "url": null,
+    "images": [
+      "../images/the-hidden-math-behind-your-dive-computer/m-value-limit.jpeg",
+      "../images/the-hidden-math-behind-your-dive-computer/dive-profile-variation.png"
+    ],
+    "internalLinks": []
+  },
+  {
+    "file": "content/en/The Moment You Feel Like Peeing in Your Wetsuit, Your Blood Turns Sluggish.md",
+    "slug": "the-moment-you-feel-like-peeing",
+    "url": null,
+    "images": [
+      "../images/the-moment-you-feel-like-peeing/immersion_diuresis_and_blood_viscosity_pathway.jpeg"
+    ],
+    "internalLinks": []
+  },
+  {
+    "file": "content/en/The Ocean Never Attacks First.md",
+    "slug": "the-ocean-never-attacks-first",
+    "url": null,
+    "images": [
+      "../images/the-ocean-never-attacks-first/heat_labile_venom_and_nematocyst_mechanism.png",
+      "../images/the-ocean-never-attacks-first/diver_horizontal_trim_and_safety_margin.jpeg"
+    ],
+    "internalLinks": []
+  },
+  {
+    "file": "content/en/The Paradox of the Deep Water.md",
+    "slug": "the-paradox-of-the-deep-water",
+    "url": null,
+    "images": [
+      "../images/the-paradox-of-the-deep-water/boyles-law-underwater-volume.png",
+      "../images/the-paradox-of-the-deep-water/shallow-water-expansion-risk.png"
+    ],
+    "internalLinks": []
+  },
+  {
+    "file": "content/en/The Principles of Accelerated Decompression.md",
+    "slug": "the-principles-of-accelerated-decompression",
+    "url": null,
+    "images": [
+      "../images/the-principles-of-accelerated-decompression/accelerated-decompression-gas-switch-gradient.jpeg"
+    ],
+    "internalLinks": []
+  },
+  {
+    "file": "content/en/The Secret of Divers Who Glide Backward Without Moving a Hand.md",
+    "slug": "the-secret-of-divers-who-glide-backward-without-moving-a-hand",
+    "url": null,
+    "images": [],
+    "internalLinks": []
+  },
+  {
+    "file": "content/en/Why Breathing Gets Stiff as Tank Pressure Drops.md",
+    "slug": "why-breathing-gets-stiff-as-tank-pressure-drops",
+    "url": null,
+    "images": [
+      "../images/why-breathing-gets-stiff-as-tank-pressure-drops/balanced_vs_unbalanced_first_stage_mechanism.jpeg"
+    ],
+    "internalLinks": []
+  },
+  {
+    "file": "content/en/Why Divers Turn Blue Even in 30°C Tropical Waters.md",
+    "slug": "why-divers-turn-blue-even-in-tropical-waters",
+    "url": null,
+    "images": [
+      "../images/why-divers-turn-blue-even-in-tropical-waters/heat_loss_mechanisms_water_vs_air.png"
+    ],
+    "internalLinks": []
+  },
+  {
+    "file": "content/en/Why Divers Who Only Flutter Kick Burn Through Air Much Faster.md",
+    "slug": "why-divers-who-only-flutter-kick-burn-through-air-much-faster",
+    "url": null,
+    "images": [],
+    "internalLinks": []
+  },
+  {
+    "file": "content/en/Why Slow, Deep Breathing Still Leaves You Out of Breath.md",
+    "slug": "why-slow-deep-breathing-still-leaves-you-out-of-breath",
+    "url": null,
+    "images": [
+      "../images/why-slow-deep-breathing-still-leaves-you-out-of-breath/dead-space-in-scuba.png",
+      "../images/why-slow-deep-breathing-still-leaves-you-out-of-breath/breathing-cycle.png"
+    ],
+    "internalLinks": []
+  },
+  {
+    "file": "content/en/Why Underwater Photos Look Blue.md",
+    "slug": "why-underwater-photos-look-blue",
+    "url": null,
+    "images": [
+      "../images/why-underwater-photos-look-blue/underwater-light-absorption-wavelength-depth.png",
+      "../images/why-underwater-photos-look-blue/snells-law-underwater-mask-refraction.png"
+    ],
+    "internalLinks": []
+  },
+  {
+    "file": "content/en/Why Your Trim Keeps Collapsing.md",
+    "slug": "why-your-trim-keeps-collapsing",
+    "url": null,
+    "images": [
+      "../images/why-your-trim-keeps-collapsing/concept-map.png",
+      "../images/why-your-trim-keeps-collapsing/change-in-cg-due-to-pins.png"
+    ],
+    "internalLinks": []
+  },
+  {
+    "file": "content/ko/0미터 아래, 공기는 왜 숨쉬기 어려운 기체가 되는가.md",
+    "slug": "why-air-becomes-harder-to-breathe-underwater",
+    "url": "/scuba/why-air-becomes-harder-to-breathe-underwater",
+    "images": [
+      "../images/why-air-becomes-harder-to-breathe-underwater/gas-density-vs-depth.png",
+      "../images/why-air-becomes-harder-to-breathe-underwater/dynamic-airway-compression-gas-density.webp",
+      "../images/why-air-becomes-harder-to-breathe-underwater/work-of-breathing-co2-retention-cycle.webp"
+    ],
+    "internalLinks": []
+  },
+  {
+    "file": "content/ko/30도 따뜻한 동남아 바다에서도 입술이 파래진다.md",
+    "slug": "why-divers-turn-blue-even-in-tropical-waters",
+    "url": "/scuba/why-divers-turn-blue-even-in-tropical-waters",
+    "images": [
+      "../images/why-divers-turn-blue-even-in-tropical-waters/heat_loss_mechanisms_water_vs_air.png"
+    ],
+    "internalLinks": []
+  },
+  {
+    "file": "content/ko/NDL부터 GF까지, 익숙한 약어에 숨겨진 의미.md",
+    "slug": "scuba-diving-acronyms-explained",
+    "url": "/scuba/scuba-diving-acronyms-explained",
+    "images": [],
+    "internalLinks": []
+  },
+  {
+    "file": "content/ko/SAC와 RMV가 만드는 안전 마진.md",
+    "slug": "how-sac-and-rmv-create-your-safety-margin",
+    "url": "/scuba/how-sac-and-rmv-create-your-safety-margin",
+    "images": [
+      "../images/how-sac-and-rmv-create-your-safety-margin/sac-vs-rmv-tank-dependency-concept.png",
+      "../images/how-sac-and-rmv-create-your-safety-margin/scuba-rmv-calculation-formula-workflow.png"
+    ],
+    "internalLinks": []
+  },
+  {
+    "file": "content/ko/SMB 런칭의 물리학.md",
+    "slug": "the-physics-of-smb-deployment",
+    "url": "/scuba/the-physics-of-smb-deployment",
+    "images": [
+      "../images/the-physics-of-smb-deployment/dsmb-gas-expansion-boyles-law.png",
+      "../images/the-physics-of-smb-deployment/dsmb-free-spool-vs-jammed-spool.png"
+    ],
+    "internalLinks": []
+  },
+  {
+    "file": "content/ko/christmas-tree-worm.md",
+    "slug": "christmas-tree-worm",
+    "url": "/scuba/christmas-tree-worm",
+    "images": [
+      "../images/christmas-tree-worm/crown-and-tube.png"
+    ],
+    "internalLinks": []
+  },
+  {
+    "file": "content/ko/dive-boat-outboard-horsepower.md",
+    "slug": "dive-boat-outboard-horsepower",
+    "url": "/scuba/dive-boat-outboard-horsepower",
+    "images": [
+      "../images/dive-boat-outboard-horsepower/outboard-power-vs-speed.png"
+    ],
+    "internalLinks": []
+  },
+  {
+    "file": "content/ko/가속 감압의 원리.md",
+    "slug": "the-principles-of-accelerated-decompression",
+    "url": "/scuba/the-principles-of-accelerated-decompression",
+    "images": [
+      "../images/the-principles-of-accelerated-decompression/accelerated-decompression-gas-switch-gradient.jpeg"
+    ],
+    "internalLinks": []
+  },
+  {
+    "file": "content/ko/감압 정지는 왜 3m 간격일까? 감압 천장과 상승 원리.md",
+    "slug": "why-decompression-stops-are-spaced-three-meters",
+    "url": "/scuba/why-decompression-stops-are-spaced-three-meters",
+    "images": [
+      "../images/why-decompression-stops-are-spaced-three-meters/decompression_ceiling_and_stop_profile.png",
+      "../images/why-decompression-stops-are-spaced-three-meters/relative_pressure_reduction_diagram.png"
+    ],
+    "internalLinks": [
+      "https://taehoonkwon.com/scuba/the-hidden-math-behind-your-dive-computer",
+      "https://taehoonkwon.com/scuba/the-principles-of-accelerated-decompression"
+    ]
+  },
+  {
+    "file": "content/ko/고요 기포와 수면 휴식.md",
+    "slug": "silent-bubbles-and-surface-intervals",
+    "url": "/scuba/silent-bubbles-and-surface-intervals",
+    "images": [
+      "../images/silent-bubbles-and-surface-intervals/silent-bubbles-formation-blood-vessel.jpeg",
+      "../images/silent-bubbles-and-surface-intervals/lung-filtration-mechanism-surface-interval.png"
+    ],
+    "internalLinks": []
+  },
+  {
+    "file": "content/ko/공기는 충분한데 왜 폐에 물이 차오를까.md",
+    "slug": "why-your-lungs-fill-with-fluid-underwater",
+    "url": "/scuba/why-your-lungs-fill-with-fluid-underwater",
+    "images": [
+      "../images/why-your-lungs-fill-with-fluid-underwater/immersion-blood-redistribution.png",
+      "../images/why-your-lungs-fill-with-fluid-underwater/pulmonary-edema-alveolar-fluid-accumulation.png"
+    ],
+    "internalLinks": []
+  },
+  {
+    "file": "content/ko/나이트록스의 양날의 검.md",
+    "slug": "the-double-edged-sword-of-nitrox",
+    "url": "/scuba/the-double-edged-sword-of-nitrox",
+    "images": [
+      "../images/the-double-edged-sword-of-nitrox/nitrox-vs-air-gas-composition.jpeg",
+      "../images/the-double-edged-sword-of-nitrox/nitrox-maximum-operating-depth-limit.png"
+    ],
+    "internalLinks": []
+  },
+  {
+    "file": "content/ko/다이빙 조석표 읽는 법: 만조·간조와 정조 시간으로 최적의 입수 타이밍 찾기.md",
+    "slug": "reading-tide-tables-for-better-diving",
+    "url": "/scuba/reading-tide-tables-for-better-diving",
+    "images": [
+      "../images/reading-tide-tables-for-better-diving/tidal_patterns_standing_and_progressive_waves.png",
+      "../images/reading-tide-tables-for-better-diving/nautical_flow_through_reef_constriction.png"
+    ],
+    "internalLinks": []
+  },
+  {
+    "file": "content/ko/다이빙 컴퓨터 알고리즘의 비밀.md",
+    "slug": "the-hidden-math-behind-your-dive-computer",
+    "url": "/scuba/the-hidden-math-behind-your-dive-computer",
+    "images": [
+      "../images/the-hidden-math-behind-your-dive-computer/m-value-limit.jpeg",
+      "../images/the-hidden-math-behind-your-dive-computer/dive-profile-variation.png"
+    ],
+    "internalLinks": []
+  },
+  {
+    "file": "content/ko/당신의 트림이 자꾸 무너지는 이유.md",
+    "slug": "why-your-trim-keeps-collapsing",
+    "url": "/scuba/why-your-trim-keeps-collapsing",
+    "images": [
+      "../images/why-your-trim-keeps-collapsing/concept-map.png",
+      "../images/why-your-trim-keeps-collapsing/change-in-cg-due-to-pins.png"
+    ],
+    "internalLinks": []
+  },
+  {
+    "file": "content/ko/마스크 선택의 기술.md",
+    "slug": "diving-mask-selection-tips",
+    "url": "/scuba/diving-mask-selection-tips",
+    "images": [
+      "../images/diving-mask-selection-tips/diving-mask-strapless-suction-test.png"
+    ],
+    "internalLinks": []
+  },
+  {
+    "file": "content/ko/멕시코 다이빙 준비, 민물 다이빙의 진실.md",
+    "slug": "preparing-for-mexico-diving",
+    "url": "/scuba/preparing-for-mexico-diving",
+    "images": [
+      "../images/preparing-for-mexico-diving/freshwater_vs_saltwater_buoyancy_and_density_comparison.png"
+    ],
+    "internalLinks": []
+  },
+  {
+    "file": "content/ko/물속에서 손 하나 까딱 않고 뒤로 미끄러지는 자들의 비밀.md",
+    "slug": "the-secret-of-divers-who-glide-backward-without-moving-a-hand",
+    "url": "/scuba/the-secret-of-divers-who-glide-backward-without-moving-a-hand",
+    "images": [],
+    "internalLinks": []
+  },
+  {
+    "file": "content/ko/바다의 지도는 눈에 보이지 않는다.md",
+    "slug": "can-underwater-animals-get-lost",
+    "url": "/scuba/can-underwater-animals-get-lost",
+    "images": [
+      "../images/can-underwater-animals-get-lost/marine-animal-multiscale-navigation-cues.png",
+      "../images/can-underwater-animals-get-lost/reef-sound-boat-noise-navigation-masking.png"
+    ],
+    "internalLinks": []
+  },
+  {
+    "file": "content/ko/산호초 생태계와 다이버의 에티켓.md",
+    "slug": "coral-reef-and-diver-etiquette",
+    "url": "/scuba/coral-reef-and-diver-etiquette",
+    "images": [
+      "../images/coral-reef-and-diver-etiquette/coral-growth-rate-timeline.jpeg",
+      "../images/coral-reef-and-diver-etiquette/diver-buoyancy-coral-protection-comparison.png"
+    ],
+    "internalLinks": []
+  },
+  {
+    "file": "content/ko/서모클라인(수온약층): 다이빙 중 마주치는 보이지 않는 벽.md",
+    "slug": "thermocline-underwater-temperature-layer",
+    "url": "/scuba/thermocline-underwater-temperature-layer",
+    "images": [
+      "../images/thermocline-underwater-temperature-layer/thermocline-temperature-depth-profile.png",
+      "../images/thermocline-underwater-temperature-layer/thermocline-underwater-light-refraction.png"
+    ],
+    "internalLinks": []
+  },
+  {
+    "file": "content/ko/서지와 스웰 속에서의 안정 유지.md",
+    "slug": "stability-in-surge-and-swell",
+    "url": "/scuba/stability-in-surge-and-swell",
+    "images": [
+      "../images/stability-in-surge-and-swell/swell-to-horizontal-surge-mechanics.jpeg",
+      "../images/stability-in-surge-and-swell/diving-surge-timing-efficiency.png"
+    ],
+    "internalLinks": []
+  },
+  {
+    "file": "content/ko/수중 사진이 파란 이유.md",
+    "slug": "why-underwater-photos-look-blue",
+    "url": "/scuba/why-underwater-photos-look-blue",
+    "images": [
+      "../images/why-underwater-photos-look-blue/underwater-light-absorption-wavelength-depth.png",
+      "../images/why-underwater-photos-look-blue/snells-law-underwater-mask-refraction.png"
+    ],
+    "internalLinks": []
+  },
+  {
+    "file": "content/ko/스쿠버 다이빙에서 수중 소리의 방향을 찾기 어려운 이유.md",
+    "slug": "underwater-sound-localization",
+    "url": "/scuba/underwater-sound-localization",
+    "images": [
+      "../images/underwater-sound-localization/arrival-time-gap.png"
+    ],
+    "internalLinks": []
+  },
+  {
+    "file": "content/ko/심해의 역설.md",
+    "slug": "the-paradox-of-the-deep-water",
+    "url": "/scuba/the-paradox-of-the-deep-water",
+    "images": [
+      "../images/the-paradox-of-the-deep-water/boyles-law-underwater-volume.png",
+      "../images/the-paradox-of-the-deep-water/shallow-water-expansion-risk.png"
+    ],
+    "internalLinks": []
+  },
+  {
+    "file": "content/ko/야간 다이빙, 빛이 사라진 바다의 새로운 얼굴.md",
+    "slug": "night-diving-ocean-after-dark",
+    "url": "/scuba/night-diving-ocean-after-dark",
+    "images": [
+      "../images/night-diving-ocean-after-dark/night-reef-day-vs-night-activity.png",
+      "../images/night-diving-ocean-after-dark/night-diving-light-etiquette.png",
+      "../images/night-diving-ocean-after-dark/night-diving-compass-current-drift.png"
+    ],
+    "internalLinks": []
+  },
+  {
+    "file": "content/ko/얕은물 기절증은 왜 일어날까.md",
+    "slug": "why-shallow-water-blackout-happens",
+    "url": "/scuba/why-shallow-water-blackout-happens",
+    "images": [
+      "../images/why-shallow-water-blackout-happens/hyperventilation-delayed-breathing-urge.png",
+      "../images/why-shallow-water-blackout-happens/freediving-ascent-hypoxia-pressure-drop.png"
+    ],
+    "internalLinks": []
+  },
+  {
+    "file": "content/ko/오늘 시야 어때요.md",
+    "slug": "how-is-the-visibility-today",
+    "url": "/scuba/how-is-the-visibility-today",
+    "images": [
+      "../images/how-is-the-visibility-today/halocline-and-visibility.png",
+      "../images/how-is-the-visibility-today/bottom-topography-resuspension.png"
+    ],
+    "internalLinks": []
+  },
+  {
+    "file": "content/ko/웻슈트 안에서 요의를 느끼는 순간, 당신의 혈액은 끈적해진다.md",
+    "slug": "the-moment-you-feel-like-peeing",
+    "url": "/scuba/the-moment-you-feel-like-peeing",
+    "images": [
+      "../images/the-moment-you-feel-like-peeing/immersion_diuresis_and_blood_viscosity_pathway.jpeg"
+    ],
+    "internalLinks": []
+  },
+  {
+    "file": "content/ko/위험한 해양 생물의 방어 메커니즘과 다이버의 자세.md",
+    "slug": "the-ocean-never-attacks-first",
+    "url": "/scuba/the-ocean-never-attacks-first",
+    "images": [
+      "../images/the-ocean-never-attacks-first/heat_labile_venom_and_nematocyst_mechanism.png",
+      "../images/the-ocean-never-attacks-first/diver_horizontal_trim_and_safety_margin.jpeg"
+    ],
+    "internalLinks": []
+  },
+  {
+    "file": "content/ko/제주 연산호 주저앉음.md",
+    "slug": "jeju-soft-coral-slumping",
+    "url": "/scuba/jeju-soft-coral-slumping",
+    "images": [
+      "../images/jeju-soft-coral-slumping/colony-shape-comparison.png"
+    ],
+    "internalLinks": []
+  },
+  {
+    "file": "content/ko/조류 다이빙 실전 가이드.md",
+    "slug": "mastering-drift-and-current",
+    "url": "/scuba/mastering-drift-and-current",
+    "images": [
+      "../images/mastering-drift-and-current/benthic_boundary_layer_velocity_profile.png"
+    ],
+    "internalLinks": []
+  },
+  {
+    "file": "content/ko/조류를 대하는 하이드로다이내믹스.md",
+    "slug": "hydrodynamics-in-currents",
+    "url": "/scuba/hydrodynamics-in-currents",
+    "images": [
+      "../images/hydrodynamics-in-currents/diver-hydrodynamics-body-angle-drag.png",
+      "../images/hydrodynamics-in-currents/ocean-floor-boundary-layer-current-mechanics.png"
+    ],
+    "internalLinks": []
+  },
+  {
+    "file": "content/ko/질소 마취와 산소 중독.md",
+    "slug": "nitrogen-narcosis-and-oxygen-toxicity",
+    "url": "/scuba/nitrogen-narcosis-and-oxygen-toxicity",
+    "images": [
+      "../images/nitrogen-narcosis-and-oxygen-toxicity/inert-gas-narcosis-neuron-membrane-mechanics.png",
+      "../images/nitrogen-narcosis-and-oxygen-toxicity/cns-vs-pulmonary-oxygen-toxicity-comparison.png"
+    ],
+    "internalLinks": []
+  },
+  {
+    "file": "content/ko/천천히 깊게 쉬어도 숨이 가쁜 이유.md",
+    "slug": "why-slow-deep-breathing-still-leaves-you-out-of-breath",
+    "url": "/scuba/why-slow-deep-breathing-still-leaves-you-out-of-breath",
+    "images": [
+      "../images/why-slow-deep-breathing-still-leaves-you-out-of-breath/dead-space-in-scuba.png",
+      "../images/why-slow-deep-breathing-still-leaves-you-out-of-breath/breathing-cycle.png"
+    ],
+    "internalLinks": []
+  },
+  {
+    "file": "content/ko/탱크 잔압이 떨어질 때 숨이 무거워지는 진짜 이유.md",
+    "slug": "why-breathing-gets-stiff-as-tank-pressure-drops",
+    "url": "/scuba/why-breathing-gets-stiff-as-tank-pressure-drops",
+    "images": [
+      "../images/why-breathing-gets-stiff-as-tank-pressure-drops/balanced_vs_unbalanced_first_stage_mechanism.jpeg"
+    ],
+    "internalLinks": []
+  },
+  {
+    "file": "content/ko/플러터 킥만 차는 다이버가 수중에서 공기를 더 많이 마시는 이유.md",
+    "slug": "why-divers-who-only-flutter-kick-burn-through-air-much-faster",
+    "url": "/scuba/why-divers-who-only-flutter-kick-burn-through-air-much-faster",
+    "images": [],
+    "internalLinks": []
+  }
+]

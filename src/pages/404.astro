@@ -1,0 +1,21 @@
+---
+import BaseLayout from "../layouts/BaseLayout.astro";
+---
+<BaseLayout title="페이지를 찾을 수 없습니다 · Taehoon Kwon" noindex>
+  <header class="page-intro">
+    <h1>페이지를 찾을 수 없습니다</h1>
+    <p>다이빙 글은 별도 사이트로 옮기기 위해 보관 중입니다. 주소를 확인하거나 홈에서 글을 둘러보세요.</p>
+  </header>
+  <a class="text-primary underline underline-offset-4" href="/">홈으로 돌아가기</a>
+  <script is:inline>
+    const path = window.location.pathname;
+    if (!/^\/(?:(?:en|ko)\/)?scuba(?:\/|$)/.test(path)) {
+      const destination = path === "/set-language"
+        ? "/"
+        : path.replace(/^\/(?:en|ko)(?=\/|$)/, "") || "/";
+      if (destination !== path) {
+        window.location.replace(destination + window.location.search + window.location.hash);
+      }
+    }
+  </script>
+</BaseLayout>

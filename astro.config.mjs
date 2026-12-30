@@ -7,6 +7,12 @@ import { unified } from "@astrojs/markdown-remark";
 export default defineConfig({
   site: "https://taehoonkwon.com",
   output: "static",
+  redirects: {
+    "/archives": { status: 301, destination: "/" },
+    "/writing": { status: 301, destination: "/" },
+    "/products": { status: 301, destination: "/about" },
+    "/products/web/alpha-signals": { status: 301, destination: "/about#projects" },
+  },
   vite: {
     plugins: [tailwindcss()],
   },

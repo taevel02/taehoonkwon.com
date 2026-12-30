@@ -1,7 +1,6 @@
 ---
 import "../styles/globals.css";
 import "../styles/article.css";
-import "katex/dist/katex.min.css";
 import GlobalNavigationBar from "../components/GlobalNavigationBar.astro";
 import Footer from "../components/Footer.astro";
 
@@ -9,9 +8,11 @@ interface Props {
   title?: string;
   description?: string;
   canonical?: string;
+  article?: boolean;
+  noindex?: boolean;
 }
 
-const { title = "Taehoon Kwon", description = "글과 사랑, 그리고 행복을 추구합니다.", canonical = Astro.url.href } = Astro.props;
+const { title = "Taehoon Kwon", description = "글과 사랑, 그리고 행복을 추구합니다.", canonical = new URL(Astro.url.pathname.replace(/\/$/, "") || "/", Astro.site).href, article = false, noindex = false } = Astro.props;
 const gaId = import.meta.env.PUBLIC_GA_MEASUREMENT_ID ?? "G-GHV52J2X34";
 ---
 <!doctype html>
@@ -20,12 +21,16 @@ const gaId = import.meta.env.PUBLIC_GA_MEASUREMENT_ID ?? "G-GHV52J2X34";
     <meta charset="UTF-8" />
     <meta name="viewport" content="width=device-width" />
     <link rel="icon" href="/favicon.ico" />
-    <link rel="canonical" href={canonical} />
+    {noindex ? <meta name="robots" content="noindex" /> : <link rel="canonical" href={canonical} />}
     <meta name="description" content={description} />
     <meta property="og:title" content={title} />
     <meta property="og:description" content={description} />
     <meta property="og:url" content={canonical} />
     <meta property="og:image" content={`${Astro.site}og.png`} />
+    <meta property="og:type" content={article ? "article" : "website"} />
+    <meta property="og:site_name" content="Taehoon Kwon" />
+    <meta name="twitter:card" content="summary_large_image" />
+    <link rel="alternate" type="application/rss+xml" title="Taehoon Kwon" href="/rss.xml" />
     <title>{title}</title>
     <script async src={`https://www.googletagmanager.com/gtag/js?id=${gaId}`}></script>
     <script is:inline define:vars={{ gaId }}>
@@ -36,9 +41,10 @@ const gaId = import.meta.env.PUBLIC_GA_MEASUREMENT_ID ?? "G-GHV52J2X34";
     </script>
   </head>
   <body>
-    <div class="container max-w-(--breakpoint-md) overflow-auto">
+    <a class="skip-link" href="#main">본문으로 건너뛰기</a>
+    <div class="publication">
       <GlobalNavigationBar />
-      <main><slot /></main>
+      <main id="main" tabindex="-1"><slot /></main>
       <Footer />
     </div>
   </body>

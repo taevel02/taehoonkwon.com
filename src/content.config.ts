@@ -7,7 +7,8 @@ const articleSchema = z.object({
   title: z.string(),
   subtitle: z.string().optional(),
   date: z.coerce.date(),
-  category: z.string(),
+  category: z.string().optional(),
+  letter: z.enum(["annual", "semiannual"]).optional(),
   thumbnail: z.string().optional(),
 });
 
@@ -16,9 +17,4 @@ const archives = defineCollection({
   schema: articleSchema,
 });
 
-const scuba = defineCollection({
-  loader: glob({ base: "./articles", pattern: "scuba/ko/**/*.md" }),
-  schema: articleSchema,
-});
-
-export const collections = { archives, scuba };
+export const collections = { archives };

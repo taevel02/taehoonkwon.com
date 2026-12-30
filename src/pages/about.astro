@@ -1,3 +1,27 @@
 ---
-return Astro.redirect("/");
+import BaseLayout from "../layouts/BaseLayout.astro";
+import { products } from "../data/products";
 ---
+<BaseLayout title="About · Taehoon Kwon" description="권태훈의 소개와 프로젝트">
+  <header class="page-intro">
+    <h1>권태훈 <span class="name-hanja">權泰勳</span></h1>
+    <p>바다를 곁에 두고, 무언가를 만들며 행복하게 살고 있습니다. 책을 읽고, 글을 쓰며 생각을 나눕니다.</p>
+  </header>
+  <div class="about-links">
+    <a href="https://abit.ly/taehoon-bookshelf">서재</a>
+    <a href="mailto:support@taehoonkwon.com">이메일</a>
+  </div>
+  <section id="projects" class="projects" aria-labelledby="projects-heading">
+    <h2 id="projects-heading">Projects</h2>
+    <ul>
+      {products.map((product) => (
+        <li>
+          {product.slug === "alpha-signals"
+            ? <><span>{product.name}</span> <span class="closed-label">서비스 종료</span></>
+            : <a href={`/products/${product.type}/${product.slug}`}>{product.slug === "yeomil-mono" ? "여밀 모노 · Yeomil Mono" : product.name}</a>}
+          {" · "}{product.tagline.ko}
+        </li>
+      ))}
+    </ul>
+  </section>
+</BaseLayout>
