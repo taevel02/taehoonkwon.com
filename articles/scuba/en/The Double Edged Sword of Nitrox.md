@@ -24,7 +24,7 @@ The extended NDL gained by reducing nitrogen does not come for free. Divers must
 
 Recreational divers generally use an oxygen partial pressure of 1.4 ata as a planning upper limit. The higher the oxygen fraction, the shallower the depth at which this limit is reached. Using that limit, the maximum operating depth (MOD) for 32% nitrox is approximately 33.7 meters. This is a limit calculated from the gas's oxygen partial pressure, not a depth to aim for or a guarantee of safety.
 
-![Example maximum operating depth for 32% nitrox / © Taehoon Kwon](../images/the-double-edged-sword-of-nitrox/nitrox-maximum-operating-depth-limit.png)
+![Calculated example of increasing oxygen partial pressure with depth for 32% nitrox, reaching the 1.4 ata planning limit at approximately 33.7 m / © Taehoon Kwon](../images/the-double-edged-sword-of-nitrox/nitrox-maximum-operating-depth-limit.png)
 
 Below this depth limit, oxygen partial pressure continues to increase, and oxygen toxicity can cause convulsions without warning. A seizure underwater can lead to loss of the regulator and drowning. Oxygen toxicity does not necessarily occur at a specific depth, nor is it ruled out at shallower depths. Exposure time and cumulative oxygen exposure across repetitive dives must also be considered.
 
