@@ -14,7 +14,7 @@ async function markdownFiles(directory) {
 
 test("Korean article collections contain valid frontmatter", async () => {
   const collections = [
-    path.join(projectRoot, "articles/archives/ko"),
+    path.join(projectRoot, "articles"),
     path.join(projectRoot, "backups/scuba/content/ko"),
   ];
   for (const directory of collections) {

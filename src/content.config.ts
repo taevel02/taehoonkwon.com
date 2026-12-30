@@ -7,13 +7,12 @@ const articleSchema = z.object({
   title: z.string(),
   subtitle: z.string().optional(),
   date: z.coerce.date(),
-  category: z.string().optional(),
   letter: z.enum(["annual", "semiannual"]).optional(),
   thumbnail: z.string().optional(),
 });
 
 const archives = defineCollection({
-  loader: glob({ base: "./articles", pattern: "archives/ko/**/*.md" }),
+  loader: glob({ base: "./articles", pattern: "*.md" }),
   schema: articleSchema,
 });
 
