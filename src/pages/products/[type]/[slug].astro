@@ -42,7 +42,7 @@ if (!product) return Astro.redirect("/products");
           <input id="font-sample" class="w-full border-b bg-transparent py-2 outline-none focus:border-primary" placeholder="미리 볼 문장을 입력하세요" />
           <input id="font-size" type="range" min="16" max="72" value="28" class="w-full accent-primary" />
           <output id="font-size-value" class="text-xs text-muted-foreground">28px</output>
-          <p id="font-preview" class="break-all font-mono text-3xl" style="font-family: 'Yeomil Mono', monospace">한글과 English, 0123456789</p>
+          <p id="font-preview" class="break-all text-3xl">한글과 English, 0123456789</p>
         </div>
       </div>
       <div>
@@ -77,3 +77,17 @@ if (!product) return Astro.redirect("/products");
     }
   });
 </script>}
+
+<style>
+  @font-face {
+    font-family: "Yeomil Mono";
+    font-weight: 400;
+    font-display: swap;
+    src: url("../../../assets/YeomilMono-Regular.woff2") format("woff2");
+  }
+
+  #font-preview {
+    font-family: "Yeomil Mono", monospace;
+    font-weight: 400;
+  }
+</style>

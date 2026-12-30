@@ -1,32 +1,10 @@
 @import "tailwindcss";
-@font-face {
-  font-family: "Yeomil Mono";
-  font-weight: 300;
-  font-display: swap;
-  src: url("/fonts/yeomil-mono/YeomilMono-Light.woff2") format("woff2");
-}
-
-@font-face {
-  font-family: "Yeomil Mono";
-  font-weight: 400;
-  font-display: swap;
-  src: url("/fonts/yeomil-mono/YeomilMono-Regular.woff2") format("woff2");
-}
-
-@font-face {
-  font-family: "Yeomil Mono";
-  font-weight: 700;
-  font-display: swap;
-  src: url("/fonts/yeomil-mono/YeomilMono-Bold.woff2") format("woff2");
-}
-
 @theme {
   --font-sans:
     "Asta Sans", -apple-system, BlinkMacSystemFont,
     system-ui, Roboto, "Helvetica Neue", "Segoe UI", "Apple SD Gothic Neo",
     "Noto Sans KR", "Malgun Gothic", "Apple Color Emoji", "Segoe UI Emoji",
     "Segoe UI Symbol", sans-serif;
-  --font-mono: "Yeomil Mono", ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, "Liberation Mono", "Courier New", monospace;
 
   --color-border: var(--border);
   --color-input: var(--input);
