@@ -9,11 +9,11 @@ const { product } = Astro.props;
 ---
 <BaseLayout title={`Privacy Policy · ${product.name}`}>
   <a href={`/products/${product.type}/${product.slug}`} class="mb-8 inline-block text-sm text-muted-foreground hover:text-primary">← {product.name}</a>
-  <h1 class="text-3xl font-medium">Privacy Policy</h1>
+  <h1 class="text-3xl font-normal">Privacy Policy</h1>
   <p class="mt-2 text-sm text-muted-foreground">Updated {product.privacy.updated}</p>
   {product.privacy.sections.map((section) => (
     <section class="mt-10 border-t pt-6">
-      <h2 class="text-xl font-medium">{section.heading.ko}</h2>
+      <h2 class="text-xl font-normal">{section.heading.ko}</h2>
       <p class="mt-2 leading-relaxed text-muted-foreground">{section.body.ko}</p>
     </section>
   ))}

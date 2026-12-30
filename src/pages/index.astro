@@ -4,12 +4,12 @@ import ArticleIndex from "../components/ArticleIndex.astro";
 import { getArticles } from "../lib/articles";
 
 const entries = (await getArticles()).filter(({ data }) => !data.letter);
-const intro = "바다를 곁에 두고, 무언가를 만듭니다. 책을 읽고 글을 쓰며, 생각을 나눕니다.";
+const intro = "Lorem ipsum dolor sit amet, consectetur adipiscing elit.";
 ---
 <BaseLayout description={intro}>
-  <header class="page-intro">
-    <h1>글</h1>
-    <p>{intro}</p>
+  <header class="page-intro home-intro">
+    <h1 class="sr-only">권태훈</h1>
+    <p lang="la">{intro}</p>
   </header>
   <ArticleIndex entries={entries} />
 </BaseLayout>

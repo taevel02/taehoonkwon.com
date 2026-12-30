@@ -2,7 +2,7 @@
 const path = Astro.url.pathname.replace(/\/$/, "") || "/";
 ---
 <header class="site-header">
-  <a class="wordmark" href="/" aria-current={path === "/" ? "page" : undefined}>Taehoon Kwon</a>
+  <a class="wordmark" href="/" aria-current={path === "/" ? "page" : undefined}>권태훈</a>
   <nav aria-label="주 메뉴">
     <a href="/letters" aria-current={path === "/letters" ? "page" : undefined}>Letters</a>
     <a href="/about" aria-current={path === "/about" ? "page" : undefined}>About</a>
