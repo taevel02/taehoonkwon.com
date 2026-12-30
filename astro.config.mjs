@@ -8,6 +8,8 @@ export default defineConfig({
   site: "https://taehoonkwon.com",
   output: "static",
   redirects: {
+    "/archives/12": { status: 301, destination: "/the-idea-of-a-university" },
+
     "/archives": { status: 301, destination: "/" },
     "/writing": { status: 301, destination: "/" },
     "/products": { status: 301, destination: "/about" },

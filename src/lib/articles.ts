@@ -1,4 +1,4 @@
-import { getCollection } from "astro:content";
+import { getCollection, type CollectionEntry } from "astro:content";
 
 export async function getArticles() {
   const entries = await getCollection("archives");
@@ -9,4 +9,6 @@ export function formatDate(date: Date) {
   return new Intl.DateTimeFormat("ko-KR", { dateStyle: "long", timeZone: "UTC" }).format(date);
 }
 
-export const letterLabels = { annual: "연간 서한", semiannual: "반기 서한" };
+export function articlePath(data: CollectionEntry<"archives">["data"]) {
+  return `${data.letter ? "/letters" : ""}/${data.id}`;
+}

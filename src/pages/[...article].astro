@@ -1,0 +1,21 @@
+---
+import { render } from "astro:content";
+import BaseLayout from "../layouts/BaseLayout.astro";
+import { articlePath, getArticles } from "../lib/articles";
+import "katex/dist/katex.min.css";
+import ArticleHeader from "../components/ArticleHeader.astro";
+
+export async function getStaticPaths() {
+  const entries = await getArticles();
+  return entries.map((entry) => ({ params: { article: articlePath(entry.data).slice(1) }, props: { entry } }));
+}
+
+const { entry } = Astro.props;
+const { Content } = await render(entry);
+---
+<BaseLayout title={`${entry.data.title} · Taehoon Kwon`} description={entry.data.subtitle ?? entry.data.title} article>
+  <article class="reading">
+    <ArticleHeader data={entry.data} />
+    <div class="prose"><Content /></div>
+  </article>
+</BaseLayout>

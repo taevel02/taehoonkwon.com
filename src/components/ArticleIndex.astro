@@ -1,27 +1,19 @@
 ---
-import { type CollectionEntry } from "astro:content";
-import { formatDate, letterLabels } from "../lib/articles";
+import type { CollectionEntry } from "astro:content";
+import { articlePath } from "../lib/articles";
 
 interface Props {
   entries: CollectionEntry<"archives">[];
 }
 const { entries } = Astro.props;
-const years = [...new Set(entries.map(({ data }) => data.date.getUTCFullYear()))];
 ---
-{years.map((year) => (
-  <section class="year-group" aria-labelledby={`year-${year}`}>
-    <h2 id={`year-${year}`}>{year}</h2>
-    <ul>
-      {entries.filter(({ data }) => data.date.getUTCFullYear() === year).map(({ data }) => (
-        <li>
-          <div>
-            {data.letter && <p class="metadata letter-kind">{letterLabels[data.letter]}</p>}
-            <h3><a href={`/archives/${data.id}`}>{data.title}</a></h3>
-            {!data.letter && data.subtitle && <p class="entry-subtitle">{data.subtitle}</p>}
-          </div>
-          <time class="metadata" datetime={data.date.toISOString().slice(0, 10)}>{formatDate(data.date)}</time>
-        </li>
-      ))}
-    </ul>
-  </section>
-))}
+<ul class="article-index">
+  {entries.map(({ data }) => (
+    <li>
+      <a href={articlePath(data)}>
+        <h2>{data.title}</h2>
+        {data.subtitle && <p class="entry-subtitle">{data.subtitle}</p>}
+      </a>
+    </li>
+  ))}
+</ul>

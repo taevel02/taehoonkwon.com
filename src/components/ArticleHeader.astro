@@ -1,0 +1,18 @@
+---
+import type { CollectionEntry } from "astro:content";
+import { formatDate } from "../lib/articles";
+
+interface Props {
+  data: CollectionEntry<"archives">["data"];
+}
+
+const { data } = Astro.props;
+---
+<header class="article-header">
+  <div class="article-meta metadata">
+    <a href={data.letter ? "/letters" : "/"}>{data.letter ? "← Letters" : "← 모든 글"}</a>
+    <time class="metadata" datetime={data.date.toISOString().slice(0, 10)}>{formatDate(data.date)}</time>
+  </div>
+  <h1>{data.title}</h1>
+  {data.subtitle && <p class="article-subtitle">{data.subtitle}</p>}
+</header>
